@@ -1,0 +1,206 @@
+:root {
+  --ink: #12343a;
+  --navy: #10363e;
+  --teal: #0b7d76;
+  --aqua: #dff3ef;
+  --gold: #e9c96a;
+  --cream: #f7f8f4;
+  --line: #dbe4df;
+  --white: #fff;
+  --muted: #66777a;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "DM Sans", sans-serif; color: var(--ink); background: var(--white); }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.container { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+
+.topbar { height: 38px; background: var(--navy); color: #e7f1ef; font-size: 12px; }
+.topbar-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+.topbar-links { display: flex; gap: 26px; }
+.topbar a:hover { color: var(--gold); }
+
+.header { height: 86px; background: rgba(255,255,255,.97); position: relative; z-index: 20; border-bottom: 1px solid rgba(16,54,62,.08); }
+.nav-wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; }
+.brand img { width: 230px; height: auto; }
+.nav { display: flex; align-items: center; gap: 28px; font-size: 14px; font-weight: 600; }
+.nav > a { height: 86px; display: flex; align-items: center; position: relative; }
+.nav > a.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--teal); }
+.nav > a:not(.nav-cta):hover { color: var(--teal); }
+.nav-cta { height: 44px !important; padding: 0 18px; color: white; background: var(--teal); border-radius: 3px; }
+.nav-cta span { margin-left: 10px; }
+.menu-toggle { display: none; width: 42px; height: 42px; border: 0; background: transparent; }
+.menu-toggle span { display: block; width: 24px; height: 2px; background: var(--ink); margin: 5px auto; }
+
+.hero { min-height: 590px; position: relative; overflow: hidden; background: #092e35; color: white; display: flex; align-items: center; }
+.hero-bg { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,43,50,.96) 0%, rgba(8,43,50,.86) 46%, rgba(8,43,50,.35) 72%, rgba(8,43,50,.15) 100%), url("https://iihmrbangalore.edu.in/wp-content/uploads/2024/07/Award-scaled.jpg") center 38%/cover; }
+.hero-grid { position: relative; display: grid; grid-template-columns: 1fr 280px; align-items: end; gap: 80px; }
+.hero-copy { max-width: 700px; padding: 75px 0; }
+.eyebrow { display: flex; align-items: center; gap: 10px; text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 700; color: #cfe5e1; margin: 0 0 22px; }
+.eyebrow span { width: 34px; height: 2px; background: var(--gold); }
+.eyebrow.dark { color: var(--teal); }
+.eyebrow.dark span { background: var(--teal); }
+.hero h1, .page-hero h1, .signup-copy h1 { font-family: "Manrope", sans-serif; font-size: clamp(52px, 6vw, 82px); line-height: 1.02; letter-spacing: -4px; margin: 0 0 24px; }
+.hero h1 em, .signup-copy h1 em { color: #b6ddd5; font-style: normal; }
+.hero-lead { max-width: 560px; color: #dde9e7; font-size: 18px; line-height: 1.7; }
+.hero-actions { display: flex; gap: 12px; margin-top: 34px; }
+.btn { height: 50px; display: inline-flex; align-items: center; justify-content: center; gap: 24px; padding: 0 22px; border: 0; border-radius: 3px; font-weight: 700; font-size: 14px; cursor: pointer; }
+.btn-primary { background: var(--gold); color: var(--navy); }
+.btn-primary:hover { background: #f2d884; }
+.btn-ghost { border: 1px solid rgba(255,255,255,.5); color: white; }
+.btn-dark { background: var(--navy); color: white; }
+.btn-light { background: white; color: var(--navy); }
+.hero-card { margin-bottom: 62px; background: rgba(255,255,255,.96); color: var(--ink); padding: 26px; border-top: 4px solid var(--gold); box-shadow: 0 16px 50px rgba(0,0,0,.16); }
+.hero-card p { color: var(--teal); text-transform: uppercase; letter-spacing: 1.5px; font-size: 11px; font-weight: 800; margin: 0 0 10px; }
+.hero-card strong { display: block; font-family: "Manrope"; font-size: 21px; line-height: 1.35; }
+.mini-divider { height: 1px; background: var(--line); margin: 20px 0 14px; }
+.hero-card span { display: block; color: var(--muted); font-size: 12px; }
+.hero-card b { display: block; margin: 4px 0 18px; }
+.hero-card a { color: var(--teal); font-size: 13px; font-weight: 800; display: flex; justify-content: space-between; }
+
+.trust-strip { background: var(--cream); border-bottom: 1px solid #edf0ec; }
+.trust-grid { min-height: 112px; display: grid; grid-template-columns: 170px 1fr; align-items: center; }
+.trust-grid > p { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700; }
+.accreditations { display: grid; grid-template-columns: repeat(4, 1fr); }
+.accreditations div { height: 50px; border-left: 1px solid var(--line); display: flex; flex-direction: column; justify-content: center; padding-left: 36px; }
+.accreditations b { font-family: "Manrope"; font-size: 18px; }
+.accreditations span { color: var(--muted); font-size: 11px; }
+
+.section { padding: 100px 0; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 42px; }
+.section-heading h2, .about-copy h2, .contact-info h2 { font-family: "Manrope"; font-size: clamp(38px, 4vw, 54px); line-height: 1.08; letter-spacing: -2.5px; margin: 0; }
+.text-link { color: var(--teal); font-weight: 800; font-size: 14px; border-bottom: 1px solid var(--teal); padding-bottom: 6px; }
+.text-link span { margin-left: 10px; }
+.program-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.program-card { min-height: 330px; border: 1px solid var(--line); padding: 34px; position: relative; transition: .25s ease; background: white; }
+.program-card.featured { background: var(--navy); color: white; border-color: var(--navy); }
+.program-card:hover { transform: translateY(-5px); box-shadow: 0 18px 35px rgba(16,54,62,.10); }
+.program-number { position: absolute; right: 24px; top: 24px; color: #9bacaa; font-size: 12px; }
+.program-icon { width: 56px; height: 56px; border-radius: 50%; background: var(--aqua); color: var(--teal); display: grid; place-items: center; font-size: 24px; margin-bottom: 48px; }
+.featured .program-icon { background: rgba(255,255,255,.1); color: var(--gold); }
+.program-card h3 { font-family: "Manrope"; font-size: 21px; margin: 0 0 12px; }
+.program-card p { color: var(--muted); line-height: 1.65; font-size: 14px; min-height: 68px; }
+.featured p { color: #c3d5d2; }
+.program-card a { display: block; margin-top: 26px; color: var(--teal); font-weight: 800; font-size: 13px; }
+.featured a { color: var(--gold); }
+.program-card a span { float: right; }
+
+.about-section { background: var(--cream); padding: 100px 0; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 75px; align-items: center; }
+.about-image { position: relative; }
+.about-image img { width: 100%; height: 480px; object-fit: cover; }
+.experience-badge { position: absolute; right: -22px; bottom: -22px; width: 150px; height: 150px; background: var(--gold); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.experience-badge strong { font-family: "Manrope"; font-size: 38px; }
+.experience-badge span { max-width: 90px; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+.about-copy > p:not(.eyebrow) { color: var(--muted); line-height: 1.75; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 30px 0; padding: 20px 0; }
+.stats div { display: flex; flex-direction: column; border-right: 1px solid var(--line); padding-left: 18px; }
+.stats div:first-child { padding-left: 0; }
+.stats div:last-child { border-right: 0; }
+.stats strong { font-family: "Manrope"; font-size: 26px; }
+.stats span { color: var(--muted); font-size: 11px; }
+
+.cta-section { background: var(--teal); color: white; }
+.cta-inner { min-height: 220px; display: flex; justify-content: space-between; align-items: center; }
+.cta-inner p { color: #bde0da; margin: 0 0 8px; }
+.cta-inner h2 { font-family: "Manrope"; font-size: 42px; letter-spacing: -2px; margin: 0; }
+
+.footer { background: #082c33; color: #c4d3d1; padding-top: 70px; }
+.footer-grid { display: grid; grid-template-columns: 1.6fr .7fr 1fr 1.2fr; gap: 50px; padding-bottom: 55px; }
+.footer-brand img { width: 210px; background: white; padding: 8px; margin-bottom: 20px; }
+.footer h3 { color: white; font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; }
+.footer-grid > div:not(.footer-brand) { display: flex; flex-direction: column; gap: 10px; }
+.footer-grid p, .footer-grid a { font-size: 13px; line-height: 1.7; }
+.footer a:hover { color: var(--gold); }
+.footer-bottom { min-height: 62px; border-top: 1px solid rgba(255,255,255,.1); display: flex; justify-content: space-between; align-items: center; font-size: 12px; }
+
+.page-hero { min-height: 380px; background: linear-gradient(90deg, rgba(8,43,50,.95), rgba(8,43,50,.68)), url("https://iihmrbangalore.edu.in/wp-content/uploads/2024/07/Award-scaled.jpg") center 35%/cover; color: white; display: flex; align-items: end; }
+.page-hero .container { padding-bottom: 70px; }
+.page-hero h1 { font-size: 68px; margin: 0; }
+.values-section { background: var(--cream); }
+.values-grid .program-card { min-height: 280px; }
+.values-grid .program-icon { margin-bottom: 28px; }
+
+.contact-hero { background: linear-gradient(90deg, rgba(8,43,50,.97), rgba(8,43,50,.72)), url("https://iihmrbangalore.edu.in/wp-content/uploads/2024/07/Inauguration-Ceremony-PGDM-2024-26-Batch-7.jpg") center/cover; }
+.contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 80px; }
+.contact-item { display: grid; grid-template-columns: 48px 1fr; gap: 16px; border-bottom: 1px solid var(--line); padding: 20px 0; }
+.contact-item > span { width: 44px; height: 44px; background: var(--aqua); color: var(--teal); border-radius: 50%; display: grid; place-items: center; font-weight: 800; }
+.contact-item small { color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+.contact-item p { margin: 5px 0 0; line-height: 1.5; }
+.form-card { background: var(--cream); border: 1px solid var(--line); padding: 38px; }
+.form-card h3 { font-family: "Manrope"; font-size: 26px; margin: 0 0 28px; }
+.field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-card label { display: block; color: var(--ink); font-size: 13px; font-weight: 700; margin-bottom: 16px; }
+.form-card input, .form-card textarea, .form-card select { width: 100%; border: 1px solid #ccd9d4; background: white; border-radius: 2px; padding: 13px 14px; margin-top: 8px; font: inherit; color: var(--ink); outline: none; }
+.form-card input:focus, .form-card textarea:focus, .form-card select:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(11,125,118,.09); }
+.form-card textarea { resize: vertical; }
+
+.signup-section { min-height: 650px; background: linear-gradient(110deg, #0a343b 0%, #0a343b 57%, #0e4549 57%, #0e4549 100%); display: flex; align-items: center; color: white; }
+.signup-grid { display: grid; grid-template-columns: 1fr 520px; gap: 70px; align-items: center; }
+.signup-copy h1 { font-size: 58px; }
+.signup-copy > p:not(.eyebrow) { max-width: 520px; line-height: 1.75; color: #ccdcda; }
+.signup-trust { display: flex; flex-direction: column; gap: 10px; margin-top: 28px; color: #bed8d3; font-size: 13px; }
+.signup-form { background: white; color: var(--ink); border: 0; }
+.signup-form .checkbox { display: flex; gap: 8px; align-items: start; color: var(--muted); font-weight: 400; }
+.signup-form .checkbox input { width: 16px; margin: 2px 0 0; }
+.signup-footer { padding: 0; background: #082c33; }
+
+@media (max-width: 980px) {
+  .container { width: min(100% - 32px, 1180px); }
+  .topbar-links a:nth-child(2), .topbar-links a:nth-child(3) { display: none; }
+  .nav { position: absolute; left: 0; right: 0; top: 86px; display: none; background: white; height: auto; flex-direction: column; align-items: stretch; gap: 0; padding: 12px 24px 24px; box-shadow: 0 12px 30px rgba(16,54,62,.12); }
+  .nav.open { display: flex; }
+  .nav > a { height: 48px; }
+  .nav > a.active::after { display: none; }
+  .nav-cta { margin-top: 8px; justify-content: center; }
+  .menu-toggle { display: block; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-card { display: none; }
+  .hero-copy { max-width: 620px; }
+  .trust-grid { grid-template-columns: 1fr; padding: 20px 0; }
+  .trust-grid > p { margin: 0 0 10px; }
+  .accreditations div { padding-left: 18px; }
+  .about-grid, .contact-grid, .signup-grid { grid-template-columns: 1fr; }
+  .about-grid { gap: 45px; }
+  .about-image { order: 2; }
+  .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; }
+  .footer-grid > div:last-child { grid-column: 2 / 4; }
+  .signup-grid { gap: 30px; padding: 60px 0; }
+  .signup-section { background: #0a343b; }
+}
+
+@media (max-width: 680px) {
+  .topbar-inner > span { max-width: 180px; }
+  .topbar-links { gap: 10px; }
+  .brand img { width: 190px; }
+  .hero { min-height: 540px; }
+  .hero h1, .page-hero h1 { font-size: 48px; letter-spacing: -2.5px; }
+  .hero-copy { padding: 55px 0; }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .btn { width: 100%; }
+  .accreditations { grid-template-columns: repeat(2, 1fr); row-gap: 12px; }
+  .accreditations div { border-left: 0; border-right: 1px solid var(--line); }
+  .section, .about-section { padding: 72px 0; }
+  .section-heading { align-items: start; }
+  .section-heading .text-link { display: none; }
+  .program-grid { grid-template-columns: 1fr; }
+  .program-card { min-height: 290px; }
+  .about-image img { height: 340px; }
+  .experience-badge { right: 12px; bottom: -18px; width: 125px; height: 125px; }
+  .stats { gap: 8px; }
+  .stats div { padding-left: 8px; }
+  .stats strong { font-size: 21px; }
+  .cta-inner { min-height: 260px; flex-direction: column; justify-content: center; align-items: start; gap: 28px; }
+  .cta-inner h2 { font-size: 34px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand, .footer-grid > div:last-child { grid-column: 1 / 3; }
+  .page-hero { min-height: 300px; }
+  .contact-grid { gap: 45px; }
+  .field-grid { grid-template-columns: 1fr; gap: 0; }
+  .form-card { padding: 24px 18px; }
+  .signup-copy h1 { font-size: 44px; }
+  .signup-form { padding: 24px 18px; }
+  .footer-bottom { gap: 16px; }
+}

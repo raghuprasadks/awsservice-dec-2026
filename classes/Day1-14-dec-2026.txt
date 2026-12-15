@@ -1,0 +1,220 @@
+Cloud Computing
+Computing in the cloud.
+Web application
+Mobile application
+Desktop application
+
+College Web application
+static 
+dynamic
+Development life cycle
+Requirements (what,source)
+design - Look and feel 
+UI & UX (User Interface & User Experience)
+Database design,
+Application Programming Interface (API) Design
+component design
+Coding - Development
+Testing - Unit Testing,Integration testing,
+system testing
+User Acceptance testing
+
+Testing - Testing team
+Deploy the application
+Setting up of testing environment
+Server - 
+Physical machine
+Software - Web server/application server
+Database
+Networking
+storage
+
+Cloud Computing Models
+Deployment model
+Public - 
+Server - Virtual servers - Shared 
+private - exclusively - costly
+hybrid - public + private
+
+Service model
+IAAS (Infrastructure As A Service)
+PAAS (Platform As A Service)
+SAAS (Software As A Service)
+
+Cloud Service Providers
+1. Amazon - aws - amazon web service
+Sign Up with AWS
+https://aws.amazon.com/
+
+
+2. Azure
+3. Google Cloud
+
+AWS Services
+Sign in as a root user
+
+S3  - Simple Storage Service
+To store data,project related files
+images,audio,video
+
+EC2 - Elastic Cloud Compute
+Server - OS - 
+softwares - web server,dataserver
+
+RDS - Relational Database Service
+
+IAM - Identity and Assess Management
+user,role,policy
+
+Amazon Sage Maker - ML Models
+
+Amazon Bedrock - Generative AI
+
+ECS - Elastic Container Service
+Docker
+
+
+1. Create a sample webpage for your college
+2. Deploy this in S3
+3. Understand concept of server
+Steps:
+create awsworkshop folder
+create programs folder inside awsworkshop
+create s3demo folder inside programs folder
+open s3demo folder in visual studio code
+create index.html file
+just add <h1>Welcome to IIHMR<h1>
+
+save the file
+To deploy on a webserver
+live server
+http://127.0.0.1:7384/
+
+To deploy sample webpage on s3
+
+search s3
+create a bucket with the name iihmr
+un-check - allow - create bucket
+
+Upload index.html
+
+click on the properties tab of the bucket which you have 
+created
+Look for
+Static website hosting
+Edit
+Enable Static website hosting
+save
+
+Click on Permission tab
+
+Bucket policy
+Edit
+
+Add following policy
+
+in google search for 
+how to host static website on aws s3
+
+google ai will provide you the steps
+
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "PublicReadGetObject",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::YOUR-BUCKET-NAME/*"
+        }
+    ]
+}
+
+Change YOUR-BUCKET-NAME to iihmr
+and save
+
+
+
+I want to create a website for my college iihmr. 
+Refer to https://iihmrbangalore.edu.in/. 
+Create website having following information .
+
+homepage , aboutus,contactus,signup
+
+EC2 - Elastic Cloud Compute
+Virtual servers
+
+Launch instance
+
+Without demo
+
+Webserver - iihmrserver1
+free tier
+create key pair
+Allow HTTP,HTTPS should be checked
+Launch instance
+
+Public ip : 3.110.27.242
+Private ip : 
+
+webservers
+nginx
+
+1.Python 
+fastapi
+
+create ec2demo folder inside programs
+folder
+create a sample api and
+run
+
+create app.py file
+create a sample python fastapi 
+in app.py
+run the program
+
+python -m venv myenv
+.\myenv\Scripts\activate
+
+create requirements.txt file
+fastapi
+uvicorn
+
+pip install -r requirements.txt
+
+python -m uvicorn app:app --host 127.0.0.1 --port 80
+
+connect
+ssh connect
+
+copy the command
+
+ssh -i "iihmrserver1kp.pem" ubuntu@ec2-3-110-27-242.ap-south-1.compute.amazonaws.com
+
+run this command using git bash in the folder where you have 
+downloaded private key
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

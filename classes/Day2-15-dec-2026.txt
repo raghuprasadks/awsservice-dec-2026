@@ -1,0 +1,80 @@
+Agenda:
+1. Deploy API's on to EC2 instance
+2. End to end ML application and deploy
+it on EC2
+3. Docker on EC2
+4. Lambda Functions
+
+Recap:
+1. Why Cloud Computing,Service providers
+Models of Cloud Computing
+Service Models
+IAAS
+PAAS
+SAAS
+Deployment Models
+Public
+Private
+Hybrid
+
+Account - AWS
+S3 - Hosted Static Website
+EC2 - We created instance
+Connecting to EC2 instance
+Python - Fast API - Sample API's
+
+
+1. End to end ML application development and deployment
+
+Steps
+Step1 : create mlapp folder inside programs folder
+Step 2 : open mlapp folder in visual studio code
+Step 3: create virtual environment using following command
+python -m venv venv
+Activate virtual environment
+.\venv\Scripts\activate
+
+AI progmpt:In copilot
+prompt1 -
+i want to create a simple classification ml
+ program using publicly available diabetic dataset.
+ Name the program as diabetics.py
+Test whether it works
+
+prompt 2:
+
+Create a API using FastAPI on top of diabetics.py to check
+ whether a person is diabetic or not
+I should be able to test the api using postman or similar tools
+using post method
+
+uvicorn api:app --host 0.0.0.0 --port 80
+prompt 3:
+Create a streamlit application to develop frontend.This application should use the FastAPI.
+
+streamlit run <program name>
+streamlit run streamlit_app.py
+
+Steps for deployment..
+
+1. Connnect to EC2
+2. Copy required project files to home directory of the server
+ scp -i "/d/kaushalya/consultancy/iihmr/credentails/iihmrserver1kp.pem" diabetics.py api.py requirements.txt streamlit_app.py requirements.txt ubuntu@ec2-3-110-27-242.ap-south-1.compute.amazonaws.com:~
+3. Create mlapp folder in the home directory of the server
+mkdir -p ~/mlapp
+
+4. Move project files to mlapp folder
+mv ~/app.py ~/requirements.txt ~/mlapp/
+5. Create and activate virtual environment in mlapp folder
+cd ~/mlapp
+python3 -m venv venv
+./venv/bin/pip install -r requirements.txt
+
+source venv/bin/activate
+
+
+6. Run stereamlit on port 80 and fastapi on port 5000
+7. Check the working
+
+
+
