@@ -31,5 +31,117 @@ Few AWS CLI commands
 aws s3 ls
 
 
+Genai using bedrock
+
+https://console.aws.amazon.com/bedrock
+
+1. create bedrockdemo folder under programs folder
+2. Download and copy all programs from the git
+https://github.com/raghuprasadks/awsservice-dec-2026/tree/main/programs/bedrockdemo
+3. Open bedrockdemo folder in visual studio code
+4. Create virtual environment inside bedrockdemo folder
+python -m venv venv
+.\venv\Scripts\activate
+
+5.pip install -r requirements.txt
+python textgeneration.py
+
+
+No code platforms
+emergent
+
+I want to build an web application to facilitate proper eating habit. This is targetted to youths in india. Basically i need a facility where they will take the picture of what they eat and upload to the application .Application should verify and suggest in case proper diet is not followed
+
+
+Docker and Docker Registry
+1. Create dockerdemo folder insider programs folder
+2. Create a virtual environment in docker demo folder
+python -m venv venv
+venv/Scripts/activate
+requirements.txt
+fastapi
+uvicorn
+pip install -r requirements.txt
+3. Create an api for a patient
+this should have functionalities such
+as adding a patient,listing a patient
+searching a patient by name
+prompt:
+I am developing an application for patient management 
+in a hospital.I want to create python flask api in app.py.
+This api should be able to add a patient,list patients,
+search patient by name
+4. Test the api
+5. Create a docker image and push to the local docker desktop
+create a Dockerfile 
+
+docker build -t patient-api .
+docker run --rm -p 8000:8000 patient-api
+
+
+6. Push the docker image to dockerhub
+
+docker login
+docker tag patient-api YOUR_DOCKERHUB_USERNAME/patient-api:latest
+docker tag patient-api raghuprasadkonandur/patient-api:latest
+
+docker push YOUR_DOCKERHUB_USERNAME/patient-api:latest
+docker push raghuprasadkonandur/patient-api:latest
+
+7. Pull dockerhub image to EC2 instance
+sudo apt update
+sudo apt install -y docker.io
+sudo systemctl enable --now docker
+sudo docker version
+
+8. Run the application on EC2
+
+sudo docker pull YOUR_DOCKERHUB_USERNAME/patient-api:latest
+sudo docker run -d \
+  --name patient-api \
+  --restart unless-stopped \
+  -p 8000:8000 \
+  YOUR_DOCKERHUB_USERNAME/patient-api:latest
+9. ECR
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
  
