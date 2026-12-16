@@ -77,4 +77,47 @@ source venv/bin/activate
 7. Check the working
 
 
+Serverless deployment
+
+lambda
+
+Steps:
+1. Search for lambda in AWS
+2. Click Create Event Function
+Author From Scratch
+Function name - lambdademoiihmr
+Runtime source - AWS-managed runtimes
+Runtime - Python 3.12
+Click Create Event Function
+
+Deploy & Test
+
+Create lambdademo folder under programs 
+
+open in visual studio code
+
+Prompt:
+I am exploring lambda service of aws. 
+Can you add a simple calculator 
+functionalities which can add,subtract,
+multiply and divide given two numbers
+
+
+create another program using fastapi.It should be used as a simple calculator. 
+I will be uploading this to lambda
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
