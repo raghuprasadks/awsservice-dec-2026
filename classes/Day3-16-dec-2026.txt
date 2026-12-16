@@ -1,0 +1,35 @@
+Agenda:
+1. AWS Bedrock - Service
+Generative AI - text generation,image generation,audio,video
+chatbot
+2. Deploy on a docker - ECR
+3. Amazon SageMaker
+
+AWS CLI - Command Line Interface
+1. Download and install AWS Cli
+
+https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html
+MSI Installer
+
+check the version in command prompt
+aws --version
+aws configure
+
+Identity And Access Management (IAM)
+Create User
+Give previlage of Admin
+Download access keys
+
+Zone 
+ap-south-1
+
+aws configure
+
+Few AWS CLI commands
+
+1. List the S3 buckets
+aws s3 ls
+
+
+
+ 
